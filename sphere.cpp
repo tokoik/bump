@@ -1,5 +1,6 @@
 #include <math.h>
 #if defined(WIN32)
+//#  pragma comment(linker, "/subsystem:\"windows\" /entry:\"mainCRTStartup\"")
 #  include "glut.h"
 #  include "glext.h"
 extern PFNGLMULTITEXCOORD3DVPROC glMultiTexCoord3dv;
